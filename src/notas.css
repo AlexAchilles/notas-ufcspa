@@ -50,3 +50,11 @@ html body #root { width: 100%; max-width: none; margin: 0; padding: 0; border: 0
 .aviso--alerta { background: #fff3dc; }
 .aviso--erro { background: #fbe9e7; }
 .nova { display: flex; gap: 8px; }
+.app { display: flex; flex-direction: column; }
+.app main { flex: 1; width: 100%; }
+.rodape-app {
+  background: #1b5078;
+  color: #fff;
+  text-align: center;
+  padding: 16px;
+}

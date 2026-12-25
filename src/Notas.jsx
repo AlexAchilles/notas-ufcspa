@@ -236,6 +236,9 @@ export default function Notas() {
             excluir={() => window.confirm(`Excluir ${m.nome}?`) && setMaterias((l) => l.filter((x) => x.id !== m.id))} />
         ))}
       </main>
+      <footer className="rodape-app">
+        <small>Toma da infobio - Alexandre Achilles</small>
+      </footer>
     </div>
   );
 }
