@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import './notas.css';
-
+import InstalarApp from './InstalarApp.jsx';
 const CHAVE = 'ufcspa-notas-v2';
 
 // Regras do Manual do Estudante da UFCSPA
@@ -226,6 +226,7 @@ export default function Notas() {
         <h1>Verificador de Notas</h1>
       </header>
       <main>
+         <InstalarApp />  
         {aviso && <p role="alert" className="aviso aviso--erro">{aviso}</p>}
         <form className="card nova" onSubmit={adicionarMateria}>
           <input value={nome} onChange={(e) => setNome(e.target.value)} placeholder="Nome da disciplina" aria-label="Nome da disciplina" />
