@@ -58,7 +58,7 @@ export default function InstalarApp() {
   return (
     <>
       <button type="button" onClick={instalar} style={estilo}>
-        ⬇ Clique aqui para instalar app no seu aparelho  ⬇ 
+      Clique aqui para instalar app
       </button>
       {ajuda && (
         <div className="card">
