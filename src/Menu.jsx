@@ -72,7 +72,7 @@ export default function Menu({ materias, setMaterias }) {
       id: novoId(),
       avaliacoes: m.avaliacoes.map((a) => ({ ...a, id: novoId() })),
     }));
-    setMaterias((atuais) => [...atuais.filter((m) => !nomes.has(chave(m.nome))), ...novas]);
+    setMaterias((atuais) => [...novas, ...atuais.filter((m) => !nomes.has(chave(m.nome)))]);
     setPendente(null);
     setAviso('Notas importadas!');
   }

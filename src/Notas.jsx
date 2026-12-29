@@ -215,7 +215,7 @@ export default function Notas() {
   function adicionarMateria(e) {
     e.preventDefault();
     if (!nome.trim()) return;
-    setMaterias((l) => [...l, { id: novoId(), nome: nome.trim(), avaliacoes: [novaAvaliacao(1, '50'), novaAvaliacao(2, '50')] }]);
+    setMaterias((l) => [{ id: novoId(), nome: nome.trim(), avaliacoes: [novaAvaliacao(1, '50'), novaAvaliacao(2, '50')] }, ...l]);
     setNome('');
   }
 
