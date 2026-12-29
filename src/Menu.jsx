@@ -12,6 +12,13 @@ const formatoValido = (dados) =>
     Array.isArray(m.avaliacoes) &&
     m.avaliacoes.every((a) => a && texto(a.nome) && texto(a.peso) && texto(a.nota)));
 
+const Icone = ({ d }) => (
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"
+    strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d={d} />
+  </svg>
+);
+
 export default function Menu({ materias, setMaterias }) {
   const [aberto, setAberto] = useState(false);
   const [pendente, setPendente] = useState(null);
@@ -83,9 +90,11 @@ export default function Menu({ materias, setMaterias }) {
             <p className="menu-titulo">Minhas notas</p>
 
             <button type="button" className="menu-item" onClick={exportar} disabled={!materias.length}>
+              <Icone d="M12 15V3M7 8l5-5 5 5M4 15v6h16v-6" />
               Exportar notas
             </button>
             <label className="menu-item">
+              <Icone d="M12 3v12M7 10l5 5 5-5M4 15v6h16v-6" />
               Importar notas
               <input type="file" accept=".json,application/json" onChange={escolher} />
             </label>
@@ -98,7 +107,10 @@ export default function Menu({ materias, setMaterias }) {
                     <li key={i}>{m.nome}{existe(m.nome) && <small> (substitui)</small>}</li>
                   ))}
                 </ul>
-                <button type="button" className="menu-item" onClick={confirmar}>Confirmar</button>
+                <button type="button" className="menu-item" onClick={confirmar}>
+                  <Icone d="M4 12l5 5L20 6" />
+                  Confirmar
+                </button>
                 <button type="button" className="menu-cancelar" onClick={() => setPendente(null)}>Cancelar</button>
               </div>
             )}
