@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import './notas.css';
 import InstalarApp from './InstalarApp.jsx';
+import Menu from './Menu.jsx';
 const CHAVE = 'ufcspa-notas-v2';
 
 // Regras do Manual do Estudante da UFCSPA
@@ -222,6 +223,7 @@ export default function Notas() {
     <div className="app">
       <title>Verificador de Notas - UFCSPA</title>
       <header className="barra">
+        <Menu materias={materias} setMaterias={setMaterias} />
         <strong>UFCSPA</strong>
         <h1>Verificador de Notas</h1>
       </header>
